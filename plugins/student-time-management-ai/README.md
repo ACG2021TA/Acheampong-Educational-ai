@@ -1,7 +1,7 @@
 # Student Time Management AI
 
 **Developer:** Dr. Akwasi Acheampong  
-**Version:** 1.0.1 — Community Edition  
+**Version:** 1.0.2 — Community Edition  
 **License:** CC-BY-NC-4.0
 
 ## Overview
