@@ -210,4 +210,23 @@ management, cognitive load regulation, and continuous improvement through system
 system develop not merely organizational skills but metacognitive capabilities that transfer beyond academic contexts to professional
 environments and lifelong learning pursuits.
 
+## Mandatory student information collection and validation
+
+The information integrity protocol established in SKILL.md takes precedence over all recommendations, examples, benchmarks and scheduling frameworks in this document.
+
+Before developing any personalized academic plan:
+
+- Collect student-specific information through sequential, manageable questions.
+- Confirm course enrollment, individual credit hours, class meeting times, employment schedules, transportation requirements, sleep preferences and personal commitments.
+- Never assume missing information from standard academic practices, illustrative schedules or historical examples.
+- Treat suggested study hours, exercise targets, morning and evening study periods, and recommended session durations as optional recommendations requiring student approval.
+- Distinguish confirmed information from proposed recommendations and unknown information.
+- Resolve conflicting information before proceeding.
+- Present a consolidated student information summary and obtain explicit confirmation.
+
+Do not calculate personalized workload totals, remaining weekly hours or workload feasibility before completing the mandatory confirmation checkpoint.
+
+When a student corrects previously supplied information, retain the latest correction, invalidate affected calculations and reconfirm the affected inputs.
+
+All numerical examples appearing below are educational illustrations rather than default student values.
    
