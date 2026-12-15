@@ -177,3 +177,37 @@ Use real date/time cells, editable tables, filters and frozen headers where supp
 For each scheduled block calculate duration in hours from end minus start; split overnight blocks. Sum disjoint categories and compare against 168 hours per week. Remaining hours equal 168 minus total scheduled hours. Variance equals actual minus planned; leave actual blank until reported. Achievement rate equals completed divided by planned tasks when denominator is positive. Avoid counting assignments twice. Flag overlap whenever two blocks on the same date intersect; flag insufficient travel time separately. Use formulas in generated workbooks where supported and verify totals.
 
 Finals sheet: course, exam date/time, priority, preparation task, planned start/end, duration, buffer, status. Workload sheet: category, planned hours, actual hours, variance, notes, total and remaining. Conflicts sheet: date, two commitments, overlap duration, resolution status. Do not silently resolve fixed conflicts.
+
+## Mandatory workbook data integrity and calculation controls
+
+Generate personalized Excel workbooks only after completing the information collection and student confirmation requirements established in SKILL.md.
+
+### Input validation
+
+- Populate workbook cells exclusively with confirmed student information, confirmed information extracted from student-provided documents, or explicitly approved recommendations.
+- Never populate missing numerical values using examples, historical data, standard assumptions or zeros.
+- Leave unknown values blank and identify them as awaiting confirmation.
+- Replace all sample course names, dates, credit hours and scheduling information with confirmed student information.
+- Do not presume the number of courses, semester duration, work shifts, commuting frequency or independent study hours.
+
+### Calculation controls
+
+- Do not calculate personalized workload totals until essential inputs have been confirmed.
+- Do not interpret blank cells as zero commitments.
+- Suppress final workload totals and feasibility classifications when essential inputs remain incomplete.
+- Reconcile confirmed weekly commitments against 168 available hours.
+- Avoid double counting overlapping activities or assignment preparation.
+- Identify scheduling conflicts, overnight shifts and insufficient transportation time.
+- Recalculate affected totals whenever the student confirms revised information.
+
+### Workbook quality assurance
+
+Include a Student Inputs and Validation worksheet containing the information category, confirmed value, information source and confirmation status.
+
+Include a Workload Reconciliation worksheet documenting the calculation basis, confirmed hours, total scheduled hours and remaining unallocated hours.
+
+Clearly distinguish confirmed commitments from approved flexible study allocations.
+
+Generate the final populated workbook only after the student approves the proposed schedule.
+
+When file generation is unavailable, provide equivalent editable tables and disclose the limitation.
