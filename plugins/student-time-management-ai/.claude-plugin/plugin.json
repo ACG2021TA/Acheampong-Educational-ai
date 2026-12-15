@@ -1,9 +1,10 @@
 {
   "name": "student-time-management-ai",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Personalized academic scheduling, workload management, study planning and student productivity.",
   "author": {
     "name": "Dr. Akwasi Acheampong"
   },
-  "homepage": "https://github.com/ACG2021TA/Acheampong-Educational-ai"
+  "homepage": "https://github.com/ACG2021TA/Acheampong-Educational-ai",
+  "license": "CC-BY-NC-4.0"
 }
