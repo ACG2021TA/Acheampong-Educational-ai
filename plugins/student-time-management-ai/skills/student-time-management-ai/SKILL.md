@@ -1,7 +1,6 @@
 ---
 name: student-time-management-ai
-description: Help students plan coursework, study time, deadlines and personal commitments;
-  generate realistic schedules and editable Excel outputs when supported.
+description: Helps students develop realistic academic schedules, manage coursework and deadlines, assess workloads, identify scheduling conflicts, and improve academic productivity.
 ---
 
 Author: Dr. Akwasi Acheampong
