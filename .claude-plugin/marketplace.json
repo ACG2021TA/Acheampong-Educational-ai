@@ -1,0 +1,21 @@
+{
+  "name": "acheampong-educational-ai",
+  "owner": {
+    "name": "Dr. Akwasi Acheampong"
+  },
+  "metadata": {
+    "description": "Free educational AI plugins supporting student success, accounting education, data analytics and academic research.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "student-time-management-ai",
+      "source": "./plugins/student-time-management-ai",
+      "description": "Personalized academic scheduling, workload management and student productivity.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Dr. Akwasi Acheampong"
+      }
+    }
+  ]
+}
